@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Organic Milk 1L",
+    "category": "Dairy",
+    "price": 3.49,
+    "store": "Trader Joe's",
+    "city": "New York",
+    "scraped_at": "2026-07-23T13:50:00.000Z",
+    "updated_at": "2026-07-23T13:50:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Organic Milk 1L",
+    "category": "Dairy",
+    "price": 3.99,
+    "store": "Whole Foods",
+    "city": "New York",
+    "scraped_at": "2026-07-23T13:50:00.000Z",
+    "updated_at": "2026-07-23T13:50:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Free-Range Eggs 12-ct",
+    "category": "Dairy",
+    "price": 5.99,
+    "store": "Trader Joe's",
+    "city": "New York",
+    "scraped_at": "2026-07-23T13:50:00.000Z",
+    "updated_at": "2026-07-23T13:50:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Free-Range Eggs 12-ct",
+    "category": "Dairy",
+    "price": 6.49,
+    "store": "Whole Foods",
+    "city": "New York",
+    "scraped_at": "2026-07-23T13:50:00.000Z",
+    "updated_at": "2026-07-23T13:50:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Sourdough Bread",
+    "category": "Bakery",
+    "price": 4.99,
+    "store": "Trader Joe's",
+    "city": "New York",
+    "scraped_at": "2026-07-23T13:50:00.000Z",
+    "updated_at": "2026-07-23T13:50:00.000Z"
+  }
+]

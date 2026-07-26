@@ -1,0 +1,13 @@
+{
+  "name": "grocery-compare-scraper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "scrape:watch": "node --watch scraper.js"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
